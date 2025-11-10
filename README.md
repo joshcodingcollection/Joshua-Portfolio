@@ -26,9 +26,9 @@ This website highlights my work as a Software Engineering student and aspiring D
 ## 🛠️ Tech Stack
 
 **Frontend:**
-- React.js (or HTML, CSS, JavaScript – depending on your setup)
-- Tailwind CSS / Bootstrap for responsive styling
-- Framer Motion for smooth animations (optional)
+- React.js
+- Tailwind CSS 
+- Framer Motion for smooth animations
 
 **Build & Deployment:**
 - Node.js
@@ -41,7 +41,6 @@ This website highlights my work as a Software Engineering student and aspiring D
 
 ## 📁 Folder Structure
 
----
    ```bash
    Joshua-Portfolio/
    │
@@ -70,24 +69,24 @@ This website highlights my work as a Software Engineering student and aspiring D
    git clone https://github.com/joshcodingcollection/Joshua-Portfolio.git
 
 Navigate into the project directory
-
-cd Joshua-Portfolio
-
+   ```bash
+   cd Joshua-Portfolio
+   ```
 
 Install dependencies
-
-npm install
-
+   ```bash
+   npm install
+   ```
 
 Start the development server
-
-npm start
-
+   ```bash
+   npm start
+   ```
 
 Build for production
-
-npm run build
-
+   ```bash
+   npm run build
+   ```
 
 Deploy on Netlify
 
