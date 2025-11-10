@@ -1,18 +1,110 @@
-# React + Vite
+# 🌟 Joshua T Sangar Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive developer portfolio built to showcase my projects, skills, and experience.  
+This website highlights my work as a Software Engineering student and aspiring Data Scientist — combining clean design with smooth user interaction.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
+🔗 **View the live site:** [https://joshuasangar-portfolio.netlify.app/]
 
-## React Compiler
+---
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## 🧩 Features
 
-Note: This will impact Vite dev & build performances.
+- 🏠 **Interactive Landing Page** – Clean and minimal introduction with professional design.
+- 👨‍💻 **About Me Section** – Highlights education, career goals, and personal story.
+- 💼 **Projects Showcase** – Displays featured projects with descriptions, screenshots, and GitHub links.
+- 🧠 **Skills Section** – Lists programming languages, tools, and technologies.
+- 📬 **Contact Form** – Allows visitors to send messages directly.
+- 📱 **Fully Responsive Design** – Optimized for desktop, tablet, and mobile devices.
+- ⚡ **Fast Performance** – Deployed on Netlify with optimized build for quick load times.
+- 🌙 **Optional Dark Mode** *(if implemented)*
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+**Frontend:**
+- React.js (or HTML, CSS, JavaScript – depending on your setup)
+- Tailwind CSS / Bootstrap for responsive styling
+- Framer Motion for smooth animations (optional)
+
+**Build & Deployment:**
+- Node.js
+- Netlify for hosting and continuous deployment
+
+**Version Control:**
+- Git & GitHub for source code management
+
+---
+
+## 📁 Folder Structure
+
+---
+
+Joshua-Portfolio/
+│
+├── public/
+│ ├── favicon.ico
+│ ├── index.html
+│ └── logo.png
+│
+├── src/
+│ ├── components/
+│ ├── assets/
+│ ├── pages/
+│ ├── App.js
+│ └── index.js
+│
+├── package.json
+├── README.md
+└── .gitignore
+
+---
+
+## ⚙️ Setup Instructions
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/joshcodingcollection/Joshua-Portfolio.git
+
+Navigate into the project directory
+
+cd Joshua-Portfolio
+
+
+Install dependencies
+
+npm install
+
+
+Start the development server
+
+npm start
+
+
+Build for production
+
+npm run build
+
+
+Deploy on Netlify
+
+Build command: npm run build
+
+Publish directory: build/
+
+📫 Contact
+
+👤 Joshua T Sangar
+🎓 Software Engineer | Aspiring Data Scientist
+📧 Email: [joshuasangar@gmail.com]
+🌐 Portfolio: https://joshuasangar-portfolio.netlify.app
+💻 GitHub: https://github.com/joshcodingcollection
+
+🏆 License
+
+This project is open source and available under the MIT License.
+
+⭐ If you like this project, consider giving it a star!
