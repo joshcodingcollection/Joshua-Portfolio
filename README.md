@@ -42,25 +42,25 @@ This website highlights my work as a Software Engineering student and aspiring D
 ## 📁 Folder Structure
 
 ---
-
-Joshua-Portfolio/
-│
-├── public/
-│ ├── favicon.ico
-│ ├── index.html
-│ └── logo.png
-│
-├── src/
-│ ├── components/
-│ ├── assets/
-│ ├── pages/
-│ ├── App.js
-│ └── index.js
-│
-├── package.json
-├── README.md
-└── .gitignore
-
+   ```bash
+   Joshua-Portfolio/
+   │
+   ├── public/
+   │ ├── favicon.ico
+   │ ├── index.html
+   │ └── logo.png
+   │
+   ├── src/
+   │ ├── components/
+   │ ├── assets/
+   │ ├── pages/
+   │ ├── App.js
+   │ └── index.js
+   │
+   ├── package.json
+   ├── README.md
+   └── .gitignore
+```
 ---
 
 ## ⚙️ Setup Instructions
@@ -97,11 +97,11 @@ Publish directory: build/
 
 📫 Contact
 
-👤 Joshua T Sangar
-🎓 Software Engineer | Aspiring Data Scientist
-📧 Email: [joshuasangar@gmail.com]
-🌐 Portfolio: https://joshuasangar-portfolio.netlify.app
-💻 GitHub: https://github.com/joshcodingcollection
+- 👤 Joshua T Sangar
+- 🎓 Software Engineer | Aspiring Data Scientist
+- 📧 Email: [joshuasangar@gmail.com]
+- 🌐 Portfolio: https://joshuasangar-portfolio.netlify.app
+- 💻 GitHub: https://github.com/joshcodingcollection
 
 🏆 License
 
